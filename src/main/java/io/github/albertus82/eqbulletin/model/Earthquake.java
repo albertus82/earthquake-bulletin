@@ -79,4 +79,18 @@ public class Earthquake implements Comparable<Earthquake> {
 		return getDetails(ZoneOffset.UTC);
 	}
 
+	public Earthquake(@NonNull String guid, @NonNull ZonedDateTime time, float magnitude, @NonNull Latitude latitude, @NonNull Longitude longitude, @NonNull Depth depth, Status status, @NonNull String region, URI link, URI enclosureUri, URI momentTensorUri) {
+		this.guid = guid;
+		this.time = time;
+		this.magnitude = magnitude;
+		this.latitude = latitude;
+		this.longitude = longitude;
+		this.depth = depth;
+		this.status = status;
+		this.region = region;
+		this.link = link;
+		this.enclosureUri = enclosureUri;
+		this.momentTensorUri = momentTensorUri;
+	}
+
 }
