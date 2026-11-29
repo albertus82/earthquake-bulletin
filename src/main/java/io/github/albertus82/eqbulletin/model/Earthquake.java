@@ -1,5 +1,7 @@
 package io.github.albertus82.eqbulletin.model;
 
+import java.math.BigDecimal;
+import java.math.RoundingMode;
 import java.net.URI;
 import java.text.NumberFormat;
 import java.time.ZoneId;
@@ -82,7 +84,7 @@ public class Earthquake implements Comparable<Earthquake> {
 	public Earthquake(@NonNull String guid, @NonNull ZonedDateTime time, float magnitude, @NonNull Latitude latitude, @NonNull Longitude longitude, @NonNull Depth depth, Status status, @NonNull String region, URI link, URI enclosureUri, URI momentTensorUri) {
 		this.guid = guid;
 		this.time = time;
-		this.magnitude = magnitude;
+		this.magnitude = BigDecimal.valueOf(magnitude).setScale(1, RoundingMode.HALF_EVEN).floatValue();
 		this.latitude = latitude;
 		this.longitude = longitude;
 		this.depth = depth;
