@@ -15,7 +15,7 @@ public enum Format {
 	QUAKEML(null);
 
 	public static final String PARAM_NAME = "fmt";
-	public static final Format DEFAULT = HTML;
+	public static final Format DEFAULT = QUAKEML;
 
 	private final String paramValue;
 
