@@ -27,7 +27,7 @@ jobs:
         sudo dpkg --add-architecture i386 && sudo apt-get update
         sudo mkdir -pm755 /etc/apt/keyrings
         sudo wget -O /etc/apt/keyrings/winehq-archive.key https://dl.winehq.org/wine-builds/winehq.key
-        sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+        sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/resolute/winehq-resolute.sources
         sudo apt-get update && sudo apt-get install -y --install-recommends wine-devel-i386:i386 winehq-stable
     - uses: actions/cache@v5
       with:
