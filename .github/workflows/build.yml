@@ -28,7 +28,7 @@ jobs:
         sudo mkdir -pm755 /etc/apt/keyrings
         sudo wget -O - https://dl.winehq.org/wine-builds/winehq.key | sudo gpg --dearmor -o /etc/apt/keyrings/winehq-archive.key -
         sudo wget -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/resolute/winehq-resolute.sources
-        sudo apt-get update && sudo apt-get install -y --install-recommends wine-devel-i386:i386 winehq-stable
+        sudo apt-get update && sudo apt-get install -y --install-recommends wine-devel winehq-stable
     - uses: actions/cache@v5
       with:
         path: ~/.m2/repository
