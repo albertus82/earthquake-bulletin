@@ -135,7 +135,7 @@
 		<dependency>
 			<groupId>org.eclipse.platform</groupId>
 			<artifactId>org.eclipse.osgi</artifactId>
-			<version>3.24.300</version>
+			<version>3.25.0</version>
 		</dependency>
 		<dependency>
 			<groupId>info.picocli</groupId>
@@ -870,7 +870,7 @@
 					<dependency>
 						<groupId>org.codehaus.mojo</groupId>
 						<artifactId>extra-enforcer-rules</artifactId>
-						<version>1.12.0</version>
+						<version>1.13.0</version>
 					</dependency>
 				</dependencies>
 			</plugin>
